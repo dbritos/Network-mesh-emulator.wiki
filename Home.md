@@ -1,1 +1,4 @@
 Welcome to the simulador-red-mesh wiki!
+
+## Introduction
+This network simulator is a front end for virtualbox openwrt machines connected trough a vde-switch and wirefilter wireless link. The front end is writing in python with pygtk gui. The python program monitor de openwrt machines with snmp protocol, showing in the main screen transmited packets for each interface, and originaors interfaces for batmam-adv protocol.The vde-switches have tap interfaces with the host machine this permit access from the host machine to the openwrt machines and monitor the packet traffic with the Wire-shark program, is possible to access to the openwrt console for any purpose. 
