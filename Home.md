@@ -12,6 +12,12 @@ The architecture is basically compound of two elements Nodos and Links (Wirefilt
 
 Figure 1
 
+The nodos are shon in figure 2 this are more complex and have the folowing elements:
+- OpenWrt, kamikaze trunk version for x86 with minimal modifications (see below)
+- VirtualBox (unmodified) the version must suport vde-switch.
+- Vde_switch must run two instance for nodo to support 2.4 GHz and 5.0 GHz networks. The vde-switch have a patch colorfull see below.
+
+
 ![Vde switch diagram](https://raw.githubusercontent.com/dbritos/Network-mesh-emulator/master/vde2c.png)
 
 Figure 2
@@ -51,3 +57,14 @@ The VirtualBox version must by 4.3 or higher.
 To verify VDE-Switch support in the network windows select in Attached to: "Generic Driver"  in the Name: box verify that exist VDE.
 The configuration of the virtual machines openwrt is made trough console with the VBoxManage command.
 
+##vde_switch
+The main advantage of vde_switch over uml_switch is that any clients can be attached to this virtual switch: VirtualBox, UML, tap interfaces, virtual interconnections, and not just UML instances.
+
+If the vde_switches were just connected with wirefilter "patch cables" without modification, we would end up creating a broadcast domain and switch loops which we don't want: The goal is to allow the packets to travel only from one host to it's neighbor, not farther.
+
+To accomplish this, the vde_switch needs to be modified to have "coloured" ports. The idea is:
+
+-each port has a "colour" (an integer number)
+-packets are only passed from ports to others with DIFFERENT colours.
+-packets are dropped on outgoing ports if it has the SAME colour (same number) as the incoming port.
+In this concept, the host port can have colour 1 while the interconnection ports have colour 0. This way, packets can only travel from the host to (all of) the interconnection ports, or from one interconnection port to the host port. However packets can not travel between the interconnection ports, thus only allowing "one hop" connections and avoiding switch loops and shared broadcast domains. The concept is illustrated in figura 2.
