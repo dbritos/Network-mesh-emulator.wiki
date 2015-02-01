@@ -42,3 +42,5 @@ ip link set dev bat0 up
 batctl -m bat0 originators
 
 </code></pre>
+
+In virtualBox is difficult to pas the IP address for the interfaces this is accomplished setting the mac address in VirtualBox and int the "rc.local" script read the mac address and  set the ip in the interfaces.
