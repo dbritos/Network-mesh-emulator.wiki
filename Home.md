@@ -64,7 +64,8 @@ If the vde_switches were just connected with wirefilter "patch cables" without m
 
 To accomplish this, the vde_switch needs to be modified to have "coloured" ports. The idea is:
 
--each port has a "colour" (an integer number)
--packets are only passed from ports to others with DIFFERENT colours.
--packets are dropped on outgoing ports if it has the SAME colour (same number) as the incoming port.
-In this concept, the host port can have colour 1 while the interconnection ports have colour 0. This way, packets can only travel from the host to (all of) the interconnection ports, or from one interconnection port to the host port. However packets can not travel between the interconnection ports, thus only allowing "one hop" connections and avoiding switch loops and shared broadcast domains. The concept is illustrated in figura 2.
+- each port has a "colour" (an integer number)
+- packets are only passed from ports to others with DIFFERENT colours.
+- packets are dropped on outgoing ports if it has the SAME colour (same number) as the incoming port.
+
+In this concept, the host port can have colour 1 the TAP port colour 2, while the interconnection ports have colour 0. In this way, packets can only travel from the host to (all of) the interconnection ports, or from one interconnection port to the host port. However packets can not travel between the interconnection ports, thus only allowing "one hop" connections and avoiding switch loops and shared broadcast domains. The concept is illustrated in figura 2.
