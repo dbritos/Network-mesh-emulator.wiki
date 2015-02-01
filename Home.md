@@ -71,3 +71,27 @@ To accomplish this, the vde_switch needs to be modified to have "coloured" ports
 In this concept, the host port can have colour 1 the TAP port colour 2, while the interconnection ports have colour 0. In this way, packets can only travel from the host to (all of) the interconnection ports, or from one interconnection port to the host port. However packets can not travel between the interconnection ports, thus only allowing "one hop" connections and avoiding switch loops and shared broadcast domains. The concept is illustrated in figure 2.
 The patch against vde2-2.3.2  (current latest stable version) to add this colour patch can be find here:
 [vde2-2.3.2_colour.patch](http://www.open-mesh.org/attachments/download/152/vde2-2.3.2_colour.patch)
+
+##wirefilter
+The wirefilter program is a tool where its posiblen simulate various link defects and limits:
+
+- packet loss
+- burst loss
+- delay
+- duplicates
+- bandwidth
+- Interface speed
+- Chanel capacity
+- noise (damage to packets)
+- mtu
+
+However as the links are only set up bidirectional, interferences can unfortunately not be simulated with this system.
+
+For advanced testing it might be necessary to apply the aforementioned link defects to some packets only whereas other packets are able to traverse the emulated environment unharmed. Once you applied the 'ethertype' patch you can specify an ethertype which wirefilter will simply forward. To apply a packet loss of 50% to all packets except batman-adv packets, run:
+
+wirefilter --ether 0x4305 -l 50
+This patch also allows to filter batman-adv packet types. To apply a packet loss of 50% to all packets except batman-adv ICMP packets, run:
+
+wirefilter --ether 0x4305:02 -l 50
+You can specify up to 10 packet types (separated by colon). The patch against vde2-2.3.1 (current latest stable version) can be found here:
+vde2-2.3.1-wirefilter-ethertype.patch
