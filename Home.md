@@ -88,10 +88,14 @@ The wirefilter program is a tool where its posiblen simulate various link defect
 However as the links are only set up bidirectional, interferences can unfortunately not be simulated with this system.
 
 For advanced testing it might be necessary to apply the aforementioned link defects to some packets only whereas other packets are able to traverse the emulated environment unharmed. Once you applied the 'ethertype' patch you can specify an ethertype which wirefilter will simply forward. To apply a packet loss of 50% to all packets except batman-adv packets, run:
-
+<pre><code>
 wirefilter --ether 0x4305 -l 50
+</code></pre>
 This patch also allows to filter batman-adv packet types. To apply a packet loss of 50% to all packets except batman-adv ICMP packets, run:
-
+<pre><code>
 wirefilter --ether 0x4305:02 -l 50
+</code></pre>
 You can specify up to 10 packet types (separated by colon). The patch against vde2-2.3.1 (current latest stable version) can be found here:
+<pre><code>
 vde2-2.3.1-wirefilter-ethertype.patch
+</code></pre>
