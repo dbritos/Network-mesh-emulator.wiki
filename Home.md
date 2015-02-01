@@ -16,4 +16,29 @@ Figure 1
 
 Figure 2
 
-There are two vde-switch connected to each openwrt machine, one for 2.4GHz connection and the other for 5.0 GHz connections. The vde-switch have a patch for colorfull.
+##OpenWrt
+A standard OpenWrt can be downloaded and configured for[ X86](http://downloads.openwrt.org/barrier_breaker/14.07/x86/generic/). Once that virtual machine is runining some packages must be download (ip, snmpd, tcpdump, netcat, kmod-batman-adv, batctl).
+
+For an automatic configuration of the network interfaces devices setup on boot must be use the following script and save it as './files/etc/rc.local' in your local OpenWrt build directory):
+
+<pre><code>
+#!/bin/sh
+# pass ip config trough ethernet mac address
+RED=$(ifconfig eth1 | sed '1,1!d' | sed 's/.*HWaddr //'| sed 's/.\{11\}://'| sed 's/.\{5\}$//')
+NUM=$(ifconfig eth1 | sed '1,1!d' | sed 's/.*HWaddr //'| sed 's/.*://'| sed 's/[\n\ ].*//')
+#delete bridge
+ifconfig br-lan down
+brctl delbr br-lan
+#delete eth0
+ip link delete eth0
+ip addr add 192.168.100.$NUM/24 dev eth0
+ip link set dev eth1 mtu 1532 up
+ip link set dev eth2 mtu 1532 up
+batctl -m bat0 interface add eth1
+batctl -m bat0 interface add eth2
+ip addr add 192.168.$RED.$NUM/24 dev bat0
+ip link set dev bat0 address 90:$NUM:$NUM:$NUM:$NUM:$NUM
+ip link set dev bat0 up
+batctl -m bat0 originators
+
+</code></pre>
