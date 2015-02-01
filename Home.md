@@ -7,4 +7,4 @@ The mesh is integrate with nodes and wireless connection. Each node diagram is s
 
 ![Vde switch diagram](https://raw.githubusercontent.com/dbritos/Network-mesh-emulator/master/vde2c.png)
 
-There are two vde-switch connected to each openwrt machine, one for 2.4GHz connection and the other for 5.0 GHz connections. The vdezswitch ha e a patch for colorfull.
+There are two vde-switch connected to each openwrt machine, one for 2.4GHz connection and the other for 5.0 GHz connections. The vde-switch have a patch for colorfull.
