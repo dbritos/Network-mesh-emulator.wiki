@@ -44,3 +44,9 @@ batctl -m bat0 originators
 </code></pre>
 
 In virtualBox is difficult to pas the IP address for the interfaces this is accomplished setting the mac address in VirtualBox and int the "rc.local" script read the mac address and  set the ip in the interfaces.
+
+##VirtualBox
+
+The VirtualBox version must by 4.3 or higher.
+To verify VDE-Switch support in the network windows select in Attached to: "Generic Driver"  in the Name: box verify that exist VDE.
+The configuration of the virtual machines openwrt is made trough console with the VBoxManage command.
