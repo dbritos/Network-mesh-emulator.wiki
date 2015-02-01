@@ -68,4 +68,6 @@ To accomplish this, the vde_switch needs to be modified to have "coloured" ports
 - packets are only passed from ports to others with DIFFERENT colours.
 - packets are dropped on outgoing ports if it has the SAME colour (same number) as the incoming port.
 
-In this concept, the host port can have colour 1 the TAP port colour 2, while the interconnection ports have colour 0. In this way, packets can only travel from the host to (all of) the interconnection ports, or from one interconnection port to the host port. However packets can not travel between the interconnection ports, thus only allowing "one hop" connections and avoiding switch loops and shared broadcast domains. The concept is illustrated in figura 2.
+In this concept, the host port can have colour 1 the TAP port colour 2, while the interconnection ports have colour 0. In this way, packets can only travel from the host to (all of) the interconnection ports, or from one interconnection port to the host port. However packets can not travel between the interconnection ports, thus only allowing "one hop" connections and avoiding switch loops and shared broadcast domains. The concept is illustrated in figure 2.
+The patch against vde2-2.3.2  (current latest stable version) to add this colour patch can be find here:
+[vde2-2.3.2_colour.patch](http://www.open-mesh.org/attachments/download/152/vde2-2.3.2_colour.patch)
