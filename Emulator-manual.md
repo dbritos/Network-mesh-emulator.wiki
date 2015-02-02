@@ -45,3 +45,5 @@ The following figure show the windows  "SELECT VIRTUAL MACHINE" with openWrt sel
 The Run/Stop menu have two option :
 - Run this launch the emulation creating de VM, the vde-switch, the wirefilter and creates the interfaces TAP and vboxnet in the host, the emulator pass from edit mode to emulation mode.
 - Stop the emulation stop the VM, the vde-switch, the wirefilter and remove the host interfaces, the emulator pas from emulation mode to edit mode. 
+
+The Tools menu and about menu is not yet implemented.
