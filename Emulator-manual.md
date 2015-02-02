@@ -16,7 +16,7 @@ If any work was saved with the option Menu File Save the topology saved is load 
 
 In the superior bar there are a menu, File, Edit Run/Stop Tools in the following figure is show the menu File.
 
-![File Menu](https://github.com/dbritos/Network-mesh-emulator/blob/master/menufile.png) 
+![File Menu](https://github.com/dbritos/Network-mesh-emulator/blob/master/menufile.png "File menu") 
 
 - The New clear the work-space to begin a new topology.
 - Open present a File dialog to choose  a topology file.
@@ -37,3 +37,6 @@ have the following entry:
 - Select VM
 
 ![Wire setup](https://github.com/dbritos/Network-mesh-emulator/blob/master/wire.png "Wire setup")
+
+
+![VM select](https://github.com/dbritos/Network-mesh-emulator/blob/master/vm.png "VM select")
