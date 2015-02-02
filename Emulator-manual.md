@@ -9,5 +9,10 @@ The program is written in Python once download in the work directory the require
 With the command:python simmeshv11.py the program must run.
 
 ##Runing the program
+When the program is running present the first screen, asking for the password it is needed to setup the interfaces in the host machine.
+
+![Password Screen](https://github.com/dbritos/Network-mesh-emulator/blob/master/pass.png "Password screen")
+
+
 
 
