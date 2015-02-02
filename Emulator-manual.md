@@ -33,11 +33,15 @@ have the following entry:
 - Delete Mesh erase current mesh topology
 - Delete Nodo erase the Nodes without connections.
 - Delete Link erase links that not connect any nodes.
-- Edit Wire Show the window "EDIT WIRE" this permit select the properties of the connection.
-- Select VM Show the window "SELECT VIRTUAL MACHINE" this show all the virtual machines of VirtualBox and one can select the appropriate VM. 
+- Edit Wire Show the window "EDIT WIRE" this permit select the properties of the connection. Is not necessary to press the OK button to make the selection is possible to let open the window and change the selection before to put the wire in the topology screen.
+- Select VM Show the window "SELECT VIRTUAL MACHINE" this show all the virtual machines of VirtualBox and one can select the appropriate VM. Is not necessary to press the OK button to make the selection of the VM, is possible to let open the window and change the selection before to put the Node in the topology screen.
 
 ![Wire setup](https://github.com/dbritos/Network-mesh-emulator/blob/master/wire.png "Wire setup")
 
 The following figure show the windows  "SELECT VIRTUAL MACHINE" with openWrt selected.
 
 ![VM select](https://github.com/dbritos/Network-mesh-emulator/blob/master/vm.png "VM select")
+
+The Run/Stop menu have two option :
+- Run this launch the emulation creating de VM, the vde-switch, the wirefilter and creates the interfaces TAP and vboxnet in the host, the emulator pass from edit mode to emulation mode.
+- Stop the emulation stop the VM, the vde-switch, the wirefilter and remove the host interfaces, the emulator pas from emulation mode to edit mode. 
