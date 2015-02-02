@@ -101,6 +101,28 @@ uci commit snmpd
 
 </code></pre>
 
+To the files /etc/snmp/snmp.conf  append the following lines.
+
+<pre><code>
+.......
+exec  .1.3.6.1.4.1.32.1.1 batctl_o /batctl_o.sh
+exec  .1.3.6.1.4.1.32.1.2 batctl_n /batctl_n.sh
+exec  .1.3.6.1.4.1.32.1.5 batctl_tg batctl_tg.sh
+</code></pre>
+
+From the host the snmp can be tested with the followings commands.
+<pre><code>
+$ snmpget -v 1 -c public 192.168.100.11 iso.3.6.1.4.1.32.1.1.101.1
+
+iso.3.6.1.4.1.32.1.1.101.1 = STRING: "80:03:00:00:07:41 80:03:00:00:07:31 80:02:00:00:07:31 80:02:00:00:07:21 80:03:00:00:07:21"
+
+batctl o nexhop
+$ snmpget -v 1 -c public 192.168.100.11 iso.3.6.1.4.1.32.1.2.101.1
+
+iso.3.6.1.4.1.32.1.2.101.1 = STRING: "80:02:00:00:07:21 80:02:00:00:07:21 80:03:00:00:07:21 80:02:00:00:07:21 80:03:00:00:07:21"
+
+</code></pre>
+
 ##VirtualBox
 
 The VirtualBox version must by 4.3 or higher.
