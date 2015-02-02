@@ -13,6 +13,10 @@ When the program is running present the first screen, asking for the password it
 
 ![Password Screen](https://github.com/dbritos/Network-mesh-emulator/blob/master/pass.png "Password screen")
 
+In the superior bar there are a menu, File, Edit Run/Stop Tools in the following figure is show the menu File.
+
+![File Menu](https://github.com/dbritos/Network-mesh-emulator/blob/master/menufile.png) 
+
 
 
 
