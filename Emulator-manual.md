@@ -50,4 +50,8 @@ The Tools menu and about menu is not yet implemented.
 
 ##Edit mode
 
+Edit mode is used to build the topology of the mesh network. With one click of the left button the nodes are create, the virtual machine of the node is setup selecting with the VM Select menu, the VM name prior to create the node. To delete nodes press the right button over the node and the node is deleted.
+To create a link is necessary at least two nodes, maintaining pressed the left button and sliding the mouse between the two nodes, press in the origin node and release in the end node. To delete a link the same action to crate a node is performed with the right button.
+When one node or one link is create this become the current node and the information on the screen is for the current node. To select other current node or current link the same action to crate or delete is performed with the middle button of the  mouse.
+
 ##Run Mode
