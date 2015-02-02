@@ -77,12 +77,27 @@ BAT=$(batctl tg | sed -n 's/.*\(..:..:..:..:..:..\).* \(..:..:..:..:..:..\).*/\1
 echo $BAT
 </code></pre>
 
+Then add entries in the configuration file SNMPD /etc/snmp/snmpd.conf using the command uci in a terminal.
 <pre><code>
 uci add snmpd exec
 uci set snmpd.@exec[-1].name=.1.3.6.1.4.1.32.1.1 
 uci set snmpd.@exec[-1].prog=batctlo
 uci set snmpd.@exec[-1].args=/batctl_o.sh
 uci commit snmpd
+
+uci add snmpd exec
+uci set snmpd.@exec[-1].name=.1.3.6.1.4.1.32.1.2 
+uci set snmpd.@exec[-1].prog=batctln
+uci set snmpd.@exec[-1].args=/batctl_n.sh
+uci commit snmpd
+
+uci add snmpd exec
+uci set snmpd.@exec[-1].name=.1.3.6.1.4.1.32.1.3 
+uci set snmpd.@exec[-1].prog=batctltg
+uci set snmpd.@exec[-1].args=/batctl_tg.sh
+uci commit snmpd
+
+/etc/init.d/snmpd restart
 
 </code></pre>
 
