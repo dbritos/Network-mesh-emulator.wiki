@@ -55,3 +55,5 @@ To create a link is necessary at least two nodes, maintaining pressed the left b
 When one node or one link is create this become the current node and the information on the screen is for the current node. To select other current node or current link the same action to crate or delete is performed with the middle button of the  mouse.
 ![Edit mode](https://github.com/dbritos/Network-mesh-emulator/blob/master/edit.png "Edit Mode")
 ##Run Mode
+
+![Run Mode](https://github.com/dbritos/Network-mesh-emulator/blob/master/run.png "Run Mode")
