@@ -54,12 +54,38 @@ In virtualBox is difficult to pas the IP address for the interfaces this is acco
 When the snmpd is installed is nedded to setup the MIB for batman-adv.
 To add custom records to the batman-adv MIB a series of shell script was conducted  running and returning to stdout what it takes SNMP.
 To request originators table  the next script was made:
-Script name _batctl_o.sh_ (for originating list)
+Script name _batctl_o.sh_ (for originator list)
 <pre><code>
 #!/bin/sh
 BAT=$(batctl o | sed -n 's/^\(..:..:..:..:..:..\).*/\1/p')
 echo $BAT
 </code></pre>
+
+Script name _batctl_n.sh_ (for next hope list)
+
+<pre><code>
+#!/bin/sh
+BAT=$(batctl o | sed -n 's/^\(..:..:..:..:..:..\).* \(..:..:..:..:..:..\).*/\2/p')
+echo $BAT
+
+</code></pre>
+Script name _batctl_tg.sh_ (for the global translation table)
+
+<pre><code>
+#!/bin/sh
+BAT=$(batctl tg | sed -n 's/.*\(..:..:..:..:..:..\).* \(..:..:..:..:..:..\).*/\1 \2/p')
+echo $BAT
+</code></pre>
+
+<pre><code>
+uci add snmpd exec
+uci set snmpd.@exec[-1].name=.1.3.6.1.4.1.32.1.1 
+uci set snmpd.@exec[-1].prog=batctlo
+uci set snmpd.@exec[-1].args=/batctl_o.sh
+uci commit snmpd
+
+</code></pre>
+
 ##VirtualBox
 
 The VirtualBox version must by 4.3 or higher.
