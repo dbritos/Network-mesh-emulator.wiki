@@ -9,6 +9,7 @@ The program is written in Python once download in the work directory the require
 With the command:python simmeshv11.py the program must run.
 
 ##Runing the program
+
 When the program is running present the first screen, asking for the password it is needed to setup the interfaces in the host machine.
 If any work was saved with the option Menu File Save the topology saved is load automatically it is saved in "data.ms".
 
@@ -53,10 +54,13 @@ The Tools menu and about menu is not yet implemented.
 Edit mode is used to build the topology of the mesh network. With one click of the left button the nodes are create, the virtual machine of the node is setup selecting with the VM Select menu, the VM name prior to create the node. To delete nodes press the right button over the node and the node is deleted.
 To create a link is necessary at least two nodes, maintaining pressed the left button and sliding the mouse between the two nodes, press in the origin node and release in the end node. To delete a link the same action to crate a node is performed with the right button.
 When one node or one link is create this become the current node and the information on the screen is for the current node. To select other current node or current link the same action to create or delete is performed with the middle button of the  mouse.
+
 ![Edit mode](https://github.com/dbritos/Network-mesh-emulator/blob/master/edit.png "Edit Mode")
 
 The figure show the layout of the screen with information of virtual machine name of the current node, the highlight node is the current node, the highlighted link is the current link in the second and third line is shown the wire properties with color pink for 2.4 GHz and light blue for 5.0 GHz.
 
 ##Run Mode
 
+Run mode is when through the Run/Stop menu Run is selected the program launch the virtual machines the vde-switch the TAP interfaces of the host and the wirefilters. once the virtual machines haved boot the screen  present the followin information:
+In the first line the Rx/Tx packets of the current Node, over the circle of each node is presented the Rx/Tx packets of the bat0 interface, and in the bottom of the screen the originators list of the current Node. 
 ![Run Mode](https://github.com/dbritos/Network-mesh-emulator/blob/master/run.png "Run Mode")
