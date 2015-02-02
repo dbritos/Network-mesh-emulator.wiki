@@ -50,8 +50,10 @@ batctl -m bat0 originators
 </code></pre>
 
 In virtualBox is difficult to pas the IP address for the interfaces this is accomplished setting the mac address in VirtualBox and int the "rc.local" script read the mac address and  set the ip in the interfaces.
+
 ###SNMPD
-When the snmpd is installed is nedded to setup the MIB for batman-adv.
+
+When the snmpd is installed in the openwrt machine is nedded to setup the MIB for batman-adv.
 To add custom records to the batman-adv MIB a series of shell script was conducted  running and returning to stdout what it takes SNMP.
 To request originators table  the next script was made:
 Script name _batctl_o.sh_ (for originator list)
