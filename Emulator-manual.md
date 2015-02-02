@@ -38,5 +38,6 @@ have the following entry:
 
 ![Wire setup](https://github.com/dbritos/Network-mesh-emulator/blob/master/wire.png "Wire setup")
 
+The following figure show the windows  "SELECT VIRTUAL MACHINE" with openWrt selected.
 
 ![VM select](https://github.com/dbritos/Network-mesh-emulator/blob/master/vm.png "VM select")
