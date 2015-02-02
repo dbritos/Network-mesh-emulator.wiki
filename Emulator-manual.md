@@ -24,3 +24,14 @@ In the superior bar there are a menu, File, Edit Run/Stop Tools in the following
 - Save as permit choose the file to save the topology.
 - Quit close all and exit the program. 
 
+The Edit menu shown in the following figure:
+
+![Menu Edit](https://github.com/dbritos/Network-mesh-emulator/blob/master/menuedit.png "Edit menu")
+
+have the following entry:
+
+- Delete Mesh
+- Delete Nodo
+- Delete Link
+- Edit Wire
+- Select VM
