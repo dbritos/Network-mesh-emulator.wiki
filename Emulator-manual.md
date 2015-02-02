@@ -30,11 +30,11 @@ The Edit menu shown in the following figure:
 
 have the following entry:
 
-- Delete Mesh
-- Delete Nodo
-- Delete Link
-- Edit Wire
-- Select VM
+- Delete Mesh erase current mesh topology
+- Delete Nodo erase the Nodes without connections.
+- Delete Link erase links that not connect any nodes.
+- Edit Wire Show the window "EDIT WIRE" this permit select the properties of the connection.
+- Select VM Show the window "SELECT VIRTUAL MACHINE" this show all the virtual machines of VirtualBox and one can select the appropriate VM. 
 
 ![Wire setup](https://github.com/dbritos/Network-mesh-emulator/blob/master/wire.png "Wire setup")
 
