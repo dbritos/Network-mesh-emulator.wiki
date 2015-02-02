@@ -35,3 +35,5 @@ have the following entry:
 - Delete Link
 - Edit Wire
 - Select VM
+
+![Wire setup](https://github.com/dbritos/Network-mesh-emulator/blob/master/wire.png "Wire setup")
