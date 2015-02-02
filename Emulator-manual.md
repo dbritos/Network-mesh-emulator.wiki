@@ -47,3 +47,7 @@ The Run/Stop menu have two option :
 - Stop the emulation stop the VM, the vde-switch, the wirefilter and remove the host interfaces, the emulator pas from emulation mode to edit mode. 
 
 The Tools menu and about menu is not yet implemented.
+
+##Edit mode
+
+##Run Mode
