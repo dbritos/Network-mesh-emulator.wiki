@@ -10,6 +10,7 @@ With the command:python simmeshv11.py the program must run.
 
 ##Runing the program
 When the program is running present the first screen, asking for the password it is needed to setup the interfaces in the host machine.
+If any work was saved with the option Menu File Save the topology saved is load automatically it is saved in "data.ms".
 
 ![Password Screen](https://github.com/dbritos/Network-mesh-emulator/blob/master/pass.png "Password screen")
 
@@ -17,6 +18,9 @@ In the superior bar there are a menu, File, Edit Run/Stop Tools in the following
 
 ![File Menu](https://github.com/dbritos/Network-mesh-emulator/blob/master/menufile.png) 
 
-
-
+- The New clear the work-space to begin a new topology.
+- Open present a File dialog to choose  a topology file.
+- Save Store the current topology in the "data.ms" file.
+- Save as permit choose the file to save the topology.
+- Quit close all and exit the program. 
 
