@@ -125,6 +125,8 @@ iso.3.6.1.4.1.32.1.2.101.1 = STRING: "80:02:00:00:07:21 80:02:00:00:07:21 80:03:
 
 </code></pre>
 
+In the [Git Hub](https://github.com/dbritos/Network-mesh-emulator/blob/master/openwrt.ova) repository there are a fully configurated virtual machine.
+Download openwrt.ova in VirtualBox go to File menu -> Import Appliance 
 ##VirtualBox
 
 The VirtualBox version must by 4.3 or higher.
