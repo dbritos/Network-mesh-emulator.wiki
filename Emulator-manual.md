@@ -7,7 +7,9 @@ The program is written in Python once download in the work directory the require
 - the python library pygtk, gobject, cairo,math, pickle os, netsnmp, time and vboxapi.
 
 With the command:python simmeshv11.py the program must run.
-
+If you no want to configure your openwrt virtual machine it can be download from the [Git Hub](https://github.com/dbritos/Network-mesh-emulator/blob/master/openwrt.ova) repository this is a fully configurated virtual machine.
+Download openwrt.ova in VirtualBox program go to File menu -> Import Appliance.
+ 
 ##Runing the program
 
 When the program is running present the first screen, asking for the password it is needed to setup the interfaces in the host machine.
