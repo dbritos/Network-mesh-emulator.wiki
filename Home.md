@@ -148,7 +148,10 @@ In this concept, the host port can have colour 1 the TAP port colour 2, while th
 The patch against vde2-2.3.2  (current latest stable version) to add this colour patch can be find here:
 [vde2-2.3.2_colour.patch](http://www.open-mesh.org/attachments/download/152/vde2-2.3.2_colour.patch)
 
+The vde-switch parched can be download from [here](https://github.com/dbritos/Network-mesh-emulator/blob/master/vde2-2.3.2-patch.tar). Attention this version can be old!
+
 ##wirefilter
+
 The wirefilter program is a tool where its posiblen simulate various link defects and limits:
 
 - packet loss
