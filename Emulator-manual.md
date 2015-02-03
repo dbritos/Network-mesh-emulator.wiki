@@ -66,4 +66,14 @@ The figure show the layout of the screen with information of virtual machine nam
 
 Run mode is when through the Run/Stop menu Run is selected the program launch the virtual machines the vde-switch the TAP interfaces of the host and the wirefilters. once the virtual machines haved boot the screen  present the followin information:
 In the first line the Rx/Tx packets of the current Node, over the circle of each node is presented the Rx/Tx packets of the bat0 interface, and in the bottom of the screen the originators list of the current Node. 
+
 ![Run Mode](https://github.com/dbritos/Network-mesh-emulator/blob/master/run.png "Run Mode")
+
+###Change link properties.
+
+Is possible to change the link properties in Run mode for do this follow the nest step:
+- Delete the link
+- Change wire properties.
+- Create a new link.
+
+Batman-adv search a new path and if this link is appropriate, it use this link.
