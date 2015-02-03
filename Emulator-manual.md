@@ -55,12 +55,13 @@ The Tools menu and about menu is not yet implemented.
 ##Edit mode
 
 Edit mode is used to build the topology of the mesh network. With one click of the left button the nodes are create, the virtual machine of the node is setup selecting with the VM Select menu, the VM name prior to create the node. To delete nodes press the right button over the node and the node is deleted.
-To create a link is necessary at least two nodes, maintaining pressed the left button and sliding the mouse between the two nodes, press in the origin node and release in the end node. To delete a link the same action to crate a node is performed with the right button.
+To create a link is necessary at least two nodes, maintaining pressed the left button and sliding the mouse between the two nodes, press in the origin node and release in the end node. To delete a link the same action to create a node is performed with the right button. If in wire properties 2.4GHz is selected, only this link is delete, if is necessary to delete the 5.0GHz link, this must be selected in wire properties.
+ 
 When one node or one link is create this become the current node and the information on the screen is for the current node. To select other current node or current link the same action to create or delete is performed with the middle button of the  mouse.
 
 ![Edit mode](https://github.com/dbritos/Network-mesh-emulator/blob/master/edit.png "Edit Mode")
 
-The figure show the layout of the screen with information of virtual machine name of the current node, the highlight node is the current node, the highlighted link is the current link in the second and third line is shown the wire properties with color pink for 2.4 GHz and light blue for 5.0 GHz.
+The figure show the layout of the screen with information of virtual machine name of the current node, the highlight node is the current node, the highlighted link is the current link in the second and third line is shown the wire properties with pink color for 2.4 GHz and light blue color for 5.0 GHz.
 
 ##Run Mode
 
@@ -71,7 +72,7 @@ In the first line the Rx/Tx packets of the current Node, over the circle of each
 
 ###Change link properties.
 
-Is possible to change the link properties in Run mode for do this follow the nest step:
+Is possible to change the link properties in Run mode for do this follow the next step:
 - Delete the link
 - Change wire properties.
 - Create a new link.
