@@ -8,7 +8,7 @@ The program is written in Python once download in the work directory the require
 
 With the command:python simmeshv11.py the program must run.
 
-If you no want to configure your openwrt virtual machine it can be download from the [Git Hub](https://github.com/dbritos/Network-mesh-emulator/blob/master/openwrt.ova) repository this is a fully configurated virtual machine.
+If you do not want to configure your openwrt virtual machine it can be download from the [Git Hub](https://github.com/dbritos/Network-mesh-emulator/blob/master/openwrt.ova) repository this is a fully configurated virtual machine.
 Download openwrt.ova in VirtualBox program go to File menu -> Import Appliance.
  
 ##Runing the program
