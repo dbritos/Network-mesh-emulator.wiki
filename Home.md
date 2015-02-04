@@ -8,7 +8,7 @@ The mesh is integrate with nodes and wireless connection. Each node diagram is s
 ## Architecture
 The architecture is basically compound of two elements Nodos and Links (Wirefilter) as shown in  the figure 1.
 
-![Mesh diagram](https://github.com/dbritos/Network-mesh-emulator/blob/master/mesh.png)
+![Mesh diagram](https://github.com/dbritos/Network-mesh-emulator/figures/blob/master/mesh.png)
 
 Figure 1
 
