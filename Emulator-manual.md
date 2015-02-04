@@ -16,11 +16,11 @@ Download openwrt.ova in VirtualBox program go to File menu -> Import Appliance.
 When the program is running present the first screen, asking for the password it is needed to setup the interfaces in the host machine.
 If any work was saved with the option Menu File Save the topology saved is load automatically it is saved in "data.ms".
 
-![Password Screen](https://github.com/dbritos/Network-mesh-emulator/blob/master/pass.png "Password screen")
+![Password Screen](https://github.com/dbritos/Network-mesh-emulator/blob/master/figures/pass.png "Password screen")
 
 In the superior bar there are a menu, File, Edit Run/Stop Tools in the following figure is show the menu File.
 
-![File Menu](https://github.com/dbritos/Network-mesh-emulator/blob/master/menufile.png "File menu") 
+![File Menu](https://github.com/dbritos/Network-mesh-emulator/blob/master/figures/menufile.png "File menu") 
 
 - The New clear the work-space to begin a new topology.
 - Open present a File dialog to choose  a topology file.
@@ -30,7 +30,7 @@ In the superior bar there are a menu, File, Edit Run/Stop Tools in the following
 
 The Edit menu shown in the following figure:
 
-![Menu Edit](https://github.com/dbritos/Network-mesh-emulator/blob/master/menuedit.png "Edit menu")
+![Menu Edit](https://github.com/dbritos/Network-mesh-emulator/blob/master/figures/menuedit.png "Edit menu")
 
 have the following entry:
 
@@ -40,11 +40,11 @@ have the following entry:
 - Edit Wire Show the window "EDIT WIRE" this permit select the properties of the connection. Is not necessary to press the OK button to make the selection is possible to let open the window and change the selection before to put the wire in the topology screen.
 - Select VM Show the window "SELECT VIRTUAL MACHINE" this show all the virtual machines of VirtualBox and one can select the appropriate VM. Is not necessary to press the OK button to make the selection of the VM, is possible to let open the window and change the selection before to put the Node in the topology screen.
 
-![Wire setup](https://github.com/dbritos/Network-mesh-emulator/blob/master/wire.png "Wire setup")
+![Wire setup](https://github.com/dbritos/Network-mesh-emulator/blob/master/figures/wire.png "Wire setup")
 
 The following figure show the windows  "SELECT VIRTUAL MACHINE" with openWrt selected.
 
-![VM select](https://github.com/dbritos/Network-mesh-emulator/blob/master/vm.png "VM select")
+![VM select](https://github.com/dbritos/Network-mesh-emulator/blob/master/figures/vm.png "VM select")
 
 The Run/Stop menu have two option :
 - Run this launch the emulation creating de VM, the vde-switch, the wirefilter and creates the interfaces TAP and vboxnet in the host, the emulator pass from edit mode to emulation mode.
@@ -59,7 +59,7 @@ To create a link is necessary at least two nodes, maintaining pressed the left b
  
 When one node or one link is create this become the current node and the information on the screen is for the current node. To select other current node or current link the same action to create or delete is performed with the middle button of the  mouse.
 
-![Edit mode](https://github.com/dbritos/Network-mesh-emulator/blob/master/edit.png "Edit Mode")
+![Edit mode](https://github.com/dbritos/Network-mesh-emulator/blob/master/figures/edit.png "Edit Mode")
 
 The figure show the layout of the screen with information of virtual machine name of the current node, the highlight node is the current node, the highlighted link is the current link in the second and third line is shown the wire properties with pink color for 2.4 GHz and light blue color for 5.0 GHz.
 
@@ -68,7 +68,7 @@ The figure show the layout of the screen with information of virtual machine nam
 Run mode is when through the Run/Stop menu Run is selected the program launch the virtual machines the vde-switch the TAP interfaces of the host and the wirefilters. once the virtual machines haved boot the screen  present the followin information:
 In the first line the Rx/Tx packets of the current Node, over the circle of each node is presented the Rx/Tx packets of the bat0 interface, and in the bottom of the screen the originators list of the current Node. 
 
-![Run Mode](https://github.com/dbritos/Network-mesh-emulator/blob/master/run.png "Run Mode")
+![Run Mode](https://github.com/dbritos/Network-mesh-emulator/blob/master/figures/run.png "Run Mode")
 
 ###Change link properties.
 
