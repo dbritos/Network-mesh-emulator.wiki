@@ -18,7 +18,7 @@ The nodos are shon in figure 2 this are more complex and have the folowing eleme
 - Vde_switch must run two instance for nodo to support 2.4 GHz and 5.0 GHz networks. The vde-switch have a patch colorfull see below.
 
 
-![Vde switch diagram](https://raw.githubusercontent.com/dbritos/Network-mesh-emulator/master/vde2c.png)
+![Vde switch diagram](https://raw.githubusercontent.com/dbritos/Network-mesh-emulator/master/figures/vde2c.png)
 
 Figure 2
 
