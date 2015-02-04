@@ -85,3 +85,7 @@ The integration with the wireshark network analyzer is very simple run Wireshark
 ![Wireshark](https://github.com/dbritos/Network-mesh-emulator/blob/master/figures/wireshark.png "wireshark")
 
 Choose the tap interface for the node and the band (2.4GHz or 5.0 GHz) that you want to inspect and the wireshark sniff in these interface.
+The notation of the tap interface "tapc24GHz11" is the following:
+- tap designate a tap interface
+- c24GHz designate the band of the interface 2.4GHz.
+- 11 Designate the Node number 11 in this case.
