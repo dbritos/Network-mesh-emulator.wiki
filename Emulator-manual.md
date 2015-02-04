@@ -78,3 +78,10 @@ Is possible to change the link properties in Run mode for do this follow the nex
 - Create a new link.
 
 Batman-adv search a new path and if this link is appropriate, it use this link.
+
+###Wireshark integration.
+The integration with the wireshark network analyzer is very simple run Wireshark and the program present the list of interfaces as shown in the figure:
+
+![Wireshark](https://github.com/dbritos/Network-mesh-emulator/blob/master/figures/wireshark.png "wireshark")
+
+Choose the tap interface for the node and the band (2.4GHz or 5.0 GHz) that you want to inspect and the wireshark sniff in these interface.
