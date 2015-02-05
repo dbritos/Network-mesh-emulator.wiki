@@ -131,19 +131,25 @@ Download openwrt.ova in VirtualBox go to File menu -> Import Appliance
 ####Ip assignations in openwrt.
 
 For assign the ip address to the VM first is assigned the MAC address to the VM. Each VM have three interfaces nic1, nic2 and nic3 this interfaces in the openwrt appear as eth0, eth1 and eth2.
-- nic1 (eth0)  mac  8001000007 + nodenumber(nn).
-- nic2 (eth1)  mac  8002000007 + nodenumber(nn). the number 2 for 2.4GHz)
-- nic3 (eth2)  mac  8005000007 + nodenumber(nn). the number 5 for 5.0GHz)
+- nic1 (eth0)  mac  80:01:00:00:07 + nodenumber(nn).
+- nic2 (eth1)  mac  80:02:00:00:07 + nodenumber(nn). the number 2 for 2.4GHz)
+- nic3 (eth2)  mac  80:05:00:00:07 + nodenumber(nn). the number 5 for 5.0GHz)
 
-For configure the VM with this mac address the following commans are used:
+For configure the VM with this mac address the following commands are used:
 <pre><code>
 VBoxManage modifyvm openwrtnn --nic1 generic --nicgenericdrv1 VDE --nicproperty1 network=/tmp/c24GHznn[2] --macaddress1 8001000007nn
 VBoxManage modifyvm openwrtnn --nic2 generic --nicgenericdrv2 VDE --nicproperty2 network=/tmp/c24GHznn[2] --macaddress2 8001000007nn
-VBoxManage modifyvm openwrtnn --nic3 generic --nicgenericdrv3 VDE --nicproperty3   network=/tmp/c24GHznn[2] --macaddress3 8001000007nn
+VBoxManage modifyvm openwrtnn --nic3 generic --nicgenericdrv3 VDE --nicproperty3 network=/tmp/c24GHznn[2] --macaddress3 8001000007nn
 </code></pre>
 
 Where:
 - nn Node number 
+
+The script in the openwrt in /etc/rc.local read the mac address of the interface eth1 and configure the ip of the interfaces:
+- eth0  192.168.100.nn
+- bat0  192.168.7.nn 
+
+and the mac address of bat0 = 90:nn:nn:nn:nn:nn
 
 ##VirtualBox
 
