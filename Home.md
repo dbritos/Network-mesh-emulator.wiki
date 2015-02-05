@@ -153,6 +153,11 @@ and the mac address of bat0 = 90:nn:nn:nn:nn:nn
 
 Whit this convention of IP and MAC address is easy to follow the packets trough the nodes.
 
+With the eth0 interface is possible to access to the nodes via ssh to the ip address 192.168.100.nn.
+The host have the vboxnet0 interface with the ip address 192.168.100.1.
+
+Each vde-switch have a tap interface through the wireshark can sniff the packets that transverse the vde-switch.
+
 ##VirtualBox
 
 The VirtualBox version must by 4.3 or higher.
