@@ -135,6 +135,16 @@ For assign the ip address to the VM first is assigned the MAC address to the VM.
 - nic2 (eth1)  mac  8002000007 + nodenumber(nn). the number 2 for 2.4GHz)
 - nic3 (eth2)  mac  8005000007 + nodenumber(nn). the number 5 for 5.0GHz)
 
+For configure the VM with this mac address the following commans are used:
+<pre><code>
+VBoxManage modifyvm openwrtnn --nic1 generic --nicgenericdrv1 VDE --nicproperty1 network=/tmp/c24GHznn[2] --macaddress1 8001000007nn
+VBoxManage modifyvm openwrtnn --nic2 generic --nicgenericdrv2 VDE --nicproperty2 network=/tmp/c24GHznn[2] --macaddress2 8001000007nn
+VBoxManage modifyvm openwrtnn --nic3 generic --nicgenericdrv3 VDE --nicproperty3   network=/tmp/c24GHznn[2] --macaddress3 8001000007nn
+</code></pre>
+
+Where:
+- nn Node number 
+
 ##VirtualBox
 
 The VirtualBox version must by 4.3 or higher.
