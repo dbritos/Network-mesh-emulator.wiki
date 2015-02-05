@@ -133,7 +133,7 @@ Download openwrt.ova in VirtualBox go to File menu -> Import Appliance
 For assign the ip address to the VM first is assigned the MAC address to the VM. Each VM have three interfaces nic1, nic2 and nic3 this interfaces in the openwrt appear as eth0, eth1 and eth2.
 - nic1 (eth0)  mac  8001000007 + nodenumber(nn).
 - nic2 (eth1)  mac  8002000007 + nodenumber(nn). the number 2 for 2.4GHz)
-- nic3 (eth2)  mac  8005000007 + nodenumber(nn). the number 5 for 2.4GHz)
+- nic3 (eth2)  mac  8005000007 + nodenumber(nn). the number 5 for 5.0GHz)
 
 ##VirtualBox
 
