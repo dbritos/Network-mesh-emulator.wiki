@@ -134,6 +134,7 @@ For assign the ip address to the VM first is assigned the MAC address to the VM.
 - nic1 (eth0)  mac  8001000007 + nodenumber(nn).
 - nic2 (eth1)  mac  8002000007 + nodenumber(nn). the number 2 for 2.4GHz)
 - nic3 (eth2)  mac  8005000007 + nodenumber(nn). the number 5 for 2.4GHz)
+
 ##VirtualBox
 
 The VirtualBox version must by 4.3 or higher.
