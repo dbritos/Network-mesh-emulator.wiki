@@ -51,7 +51,7 @@ batctl -m bat0 originators
 
 In virtualBox is difficult to pas the IP address for the interfaces this is accomplished setting the mac address in VirtualBox and int the "rc.local" script read the mac address and  set the ip in the interfaces.
 
-###SNMPD
+####SNMPD
 
 When the snmpd is installed in the openwrt machine is nedded to setup the MIB for batman-adv.
 To add custom records to the batman-adv MIB a series of shell script was conducted  running and returning to stdout what it takes SNMP.
@@ -127,6 +127,13 @@ iso.3.6.1.4.1.32.1.2.101.1 = STRING: "80:02:00:00:07:21 80:02:00:00:07:21 80:03:
 
 In the [Git Hub](https://github.com/dbritos/Network-mesh-emulator/blob/master/openwrt.ova) repository there are a fully configurated virtual machine.
 Download openwrt.ova in VirtualBox go to File menu -> Import Appliance 
+
+####Ip assignations in openwrt.
+
+For assign the ip address to the VM first is assigned the MAC address to the VM. Each VM have three interfaces nic1, nic2 and nic3 this interfaces in the openwrt appear as eth0, eth1 and eth2.
+- nic1 (eth0)  mac  8001000007 + nodenumber(nn).
+- nic2 (eth1)  mac  8002000007 + nodenumber(nn). the number 2 for 2.4GHz)
+- nic3 (eth2)  mac  8005000007 + nodenumber(nn). the number 5 for 2.4GHz)
 ##VirtualBox
 
 The VirtualBox version must by 4.3 or higher.
