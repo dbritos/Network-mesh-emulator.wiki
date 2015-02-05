@@ -151,6 +151,8 @@ The script in the openwrt in /etc/rc.local read the mac address of the interface
 
 and the mac address of bat0 = 90:nn:nn:nn:nn:nn
 
+Whit this convention of IP and MAC address is easy to follow the packets trough the nodes.
+
 ##VirtualBox
 
 The VirtualBox version must by 4.3 or higher.
