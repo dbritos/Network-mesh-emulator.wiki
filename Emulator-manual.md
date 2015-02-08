@@ -24,8 +24,8 @@ In the superior bar there are a menu, File, Edit Run/Stop Tools in the following
 
 - The New clear the work-space to begin a new topology.
 - Open present a File dialog to choose  a topology file.
-- Save Store the current topology in the "data.ms" file.
-- Save as permit choose the file to save the topology.
+- Save Store the current topology in the "data.ms" file. (First must stop the emulation).
+- Save as permit choose the file to save the topology.(First must stop the emulation).
 - Quit close all and exit the program. 
 
 The Edit menu shown in the following figure:
