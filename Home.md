@@ -41,9 +41,9 @@ config interface 'lan'
 
 config interface 'mesh0'
 	option ifname 'eth1'
-	option _orig_ifname 'eth1'
-	option _orig_bridge 'false'
-	option proto 'dhcp'
+	option proto 'batadv'
+	option mesh 'bat0'
+	option mtu '1538'
 
 config interface 'mesh1'
 	option ifname 'eth2'
