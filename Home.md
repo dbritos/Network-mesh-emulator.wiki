@@ -25,6 +25,36 @@ Figure 2
 ##OpenWrt
 A standard OpenWrt can be downloaded and configured for[ X86](http://downloads.openwrt.org/barrier_breaker/14.07/x86/generic/). Once that virtual machine is runining some packages must be download (ip, snmpd, tcpdump, netcat, kmod-batman-adv, batctl).
 
+The file /etc/config/network must be set in the following form:
+
+<pre><code>
+
+config interface 'loopback'
+	option ifname 'lo'
+	option proto 'static'
+	option ipaddr '127.0.0.1'
+	option netmask '255.0.0.0'
+
+config interface 'lan'
+	option ifname 'eth0'
+	option proto 'dhcp'
+
+config interface 'mesh0'
+	option ifname 'eth1'
+	option _orig_ifname 'eth1'
+	option _orig_bridge 'false'
+	option proto 'dhcp'
+
+config interface 'mesh1'
+	option ifname 'eth2'
+	option proto 'batadv'
+	option mesh 'bat0'
+	option mtu '1538'
+
+config globals 'globals'
+	option ula_prefix 'fdd1:e2dc:f954::/48'
+</code></pre>
+
 For an automatic configuration of the network interfaces devices setup on boot must be use the following script and save it as './files/etc/rc.local' in your local OpenWrt build directory):
 
 <pre><code>
