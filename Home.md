@@ -97,7 +97,7 @@ Script name _batctl_n.sh_ (for next hope list)
 
 <pre><code>
 #!/bin/sh
-BAT=$(batctl o | sed -n 's/^\(..:..:..:..:..:..\).* \(..:..:..:..:..:..\).*/\1 \2/p')
+BAT=$(batctl o | sed -n 's/^\(..:..:..:..:..:..\).\{19\}* \(..:..:..:..:..:..\).*/\1 \2/p')
 )
 echo $BAT
 
