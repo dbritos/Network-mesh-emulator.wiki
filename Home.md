@@ -12,7 +12,7 @@ The architecture is basically compound of two elements Nodos and Links (Wirefilt
 
 Figure 1
 
-The nodos are shon in figure 2 this are more complex and have the folowing elements:
+The nodos are shown in figure 2 this are more complex and have the folowing elements:
 - OpenWrt, kamikaze trunk version for x86 with minimal modifications (see below)
 - VirtualBox (unmodified) the version must suport vde-switch.
 - Vde_switch must run two instance for nodo to support 2.4 GHz and 5.0 GHz networks. The vde-switch have a patch colorfull see below.
